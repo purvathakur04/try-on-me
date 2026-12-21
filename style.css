@@ -1,0 +1,61 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F7F6F3;
+  color: #1E293B;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: 76px;
+}
+
+.studio-grid {
+  background-image: radial-gradient(rgba(30, 41, 59, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.turntable-stage {
+  perspective: 1100px;
+}
+
+.turntable-body {
+  transform-style: preserve-3d;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.turntable-body.spinning {
+  transition: none;
+}
+
+.bottom-nav-btn.active {
+  color: #5B5BD6;
+}
+
+.bottom-nav-btn.active .bottom-nav-icon {
+  background-color: #EEF2FF;
+  color: #5B5BD6;
+}
+
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+/* Uploaded Dress/Garment Photo Overlay */
+.uploaded-garment-overlay {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  width: 150px;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  z-index: 30;
+  filter: drop-shadow(0 8px 16px rgba(15, 23, 42, 0.14));
+}
+.uploaded-garment-overlay:active {
+  cursor: grabbing;
+}
